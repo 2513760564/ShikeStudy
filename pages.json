@@ -1,0 +1,107 @@
+{
+  "pages": [
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationBarTitleText": "拾课"
+      }
+    },
+    {
+      "path": "pages/tasks/index",
+      "style": {
+        "navigationBarTitleText": "学习计划"
+      }
+    },
+    {
+      "path": "pages/checkin/index",
+      "style": {
+        "navigationBarTitleText": "学习打卡"
+      }
+    },
+    {
+      "path": "pages/notes/index",
+      "style": {
+        "navigationBarTitleText": "复习笔记"
+      }
+    },
+    {
+      "path": "pages/stats/index",
+      "style": {
+        "navigationBarTitleText": "学习看板"
+      }
+    },
+    {
+      "path": "pages/task-detail/index",
+      "style": {
+        "navigationBarTitleText": "任务详情"
+      }
+    },
+    {
+      "path": "pages/task-edit/index",
+      "style": {
+        "navigationBarTitleText": "编辑学习任务"
+      }
+    },
+    {
+      "path": "pages/session-edit/index",
+      "style": {
+        "navigationBarTitleText": "记录学习"
+      }
+    },
+    {
+      "path": "pages/note-edit/index",
+      "style": {
+        "navigationBarTitleText": "编辑复习笔记"
+      }
+    },
+    {
+      "path": "pages/settings/index",
+      "style": {
+        "navigationBarTitleText": "个人设置"
+      }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarBackgroundColor": "#f4f6f3",
+    "backgroundColor": "#f4f6f3"
+  },
+  "tabBar": {
+    "color": "#728478",
+    "selectedColor": "#28745a",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tabs/home.png",
+        "selectedIconPath": "static/tabs/home-active.png"
+      },
+      {
+        "pagePath": "pages/tasks/index",
+        "text": "计划",
+        "iconPath": "static/tabs/tasks.png",
+        "selectedIconPath": "static/tabs/tasks-active.png"
+      },
+      {
+        "pagePath": "pages/checkin/index",
+        "text": "打卡",
+        "iconPath": "static/tabs/checkin.png",
+        "selectedIconPath": "static/tabs/checkin-active.png"
+      },
+      {
+        "pagePath": "pages/notes/index",
+        "text": "笔记",
+        "iconPath": "static/tabs/notes.png",
+        "selectedIconPath": "static/tabs/notes-active.png"
+      },
+      {
+        "pagePath": "pages/stats/index",
+        "text": "看板",
+        "iconPath": "static/tabs/stats.png",
+        "selectedIconPath": "static/tabs/stats-active.png"
+      }
+    ]
+  }
+}
